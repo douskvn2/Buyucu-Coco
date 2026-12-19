@@ -1,0 +1,234 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://Scripts/Backdrop.gd" id="bg"]
+[ext_resource type="Script" path="res://Scripts/Stage.gd" id="stage"]
+[ext_resource type="Script" path="res://Scripts/ChapterHUD.gd" id="ui"]
+[ext_resource type="TileSet" path="res://Assets/Cistern/tiles.tres" id="tiles"]
+[ext_resource type="PackedScene" path="res://Scenes/Prefabs/player.tscn" id="player"]
+[ext_resource type="PackedScene" path="res://Scenes/Prefabs/LevelFinishDoor.tscn" id="door"]
+[ext_resource type="PackedScene" path="res://Scenes/Prefabs/Coin.tscn" id="item"]
+[ext_resource type="Script" path="res://Scripts/Vine.gd" id="vine"]
+[ext_resource type="Script" path="res://Scripts/Thorn.gd" id="thorn"]
+[ext_resource type="Script" path="res://Scripts/Enemy.gd" id="enemy"]
+[ext_resource type="Script" path="res://Scripts/Fixture.gd" id="fixture"]
+[ext_resource type="FontFile" path="res://Assets/Fonts/VT323-Regular.ttf" id="font"]
+
+[node name="Level_10" type="Node2D"]
+script = ExtResource("stage")
+number = 10
+width = 3200
+
+[node name="Cistern" type="CanvasLayer" parent="."]
+script = ExtResource("bg")
+
+[node name="Ground" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAcAAAAAAAAAAAAAAAgAAAAGAAEAAAAAAAkAAAABAAEAAAAAAAoAAAACAAEAAAAAAAsAAAADAAEAAAABAAcAAAADAAAAAAABAAgAAAAGAAEAAAABAAkAAAACAAEAAAABAAoAAAADAAEAAAABAAsAAAAAAAEAAAACAAcAAAADAAAAAAACAAgAAAAGAAEAAAACAAkAAAADAAEAAAACAAoAAAAAAAEAAAACAAsAAAABAAEAAAADAAcAAAACAAAAAAADAAgAAAAGAAEAAAADAAkAAAAAAAEAAAADAAoAAAABAAEAAAADAAsAAAACAAEAAAAEAAcAAAACAAAAAAAEAAgAAAAGAAEAAAAEAAkAAAAHAAEAAAAEAAoAAAACAAEAAAAEAAsAAAADAAEAAAAFAAcAAAABAAAAAAAFAAgAAAAGAAEAAAAFAAkAAAAHAAEAAAAFAAoAAAADAAEAAAAFAAsAAAAAAAEAAAAGAAcAAAABAAAAAAAGAAgAAAAGAAEAAAAGAAkAAAADAAEAAAAGAAoAAAAAAAEAAAAGAAsAAAABAAEAAAAHAAcAAAAAAAAAAAAHAAgAAAAGAAEAAAAHAAkAAAAAAAEAAAAHAAoAAAABAAEAAAAHAAsAAAACAAEAAAAIAAcAAAAAAAAAAAAIAAgAAAAGAAEAAAAIAAkAAAABAAEAAAAIAAoAAAACAAEAAAAIAAsAAAADAAEAAAAKAAYAAAAEAAAAAAALAAYAAAAEAAAAAAAMAAYAAAAEAAAAAAANAAYAAAAEAAAAAAAPAAcAAAAAAAAAAAAPAAgAAAAGAAEAAAAPAAkAAAAAAAEAAAAPAAoAAAABAAEAAAAPAAsAAAACAAEAAAAQAAcAAAAAAAAAAAAQAAgAAAAGAAEAAAAQAAkAAAABAAEAAAAQAAoAAAACAAEAAAAQAAsAAAADAAEAAAARAAMAAAAEAAAAAAARAAcAAAADAAAAAAARAAgAAAAGAAEAAAARAAkAAAACAAEAAAARAAoAAAADAAEAAAARAAsAAAAAAAEAAAASAAMAAAAEAAAAAAASAAcAAAADAAAAAAASAAgAAAAGAAEAAAASAAkAAAADAAEAAAASAAoAAAAAAAEAAAASAAsAAAABAAEAAAATAAMAAAAEAAAAAAATAAcAAAACAAAAAAATAAgAAAAGAAEAAAATAAkAAAAAAAEAAAATAAoAAAABAAEAAAATAAsAAAACAAEAAAAUAAMAAAAEAAAAAAAUAAcAAAACAAAAAAAUAAgAAAAGAAEAAAAUAAkAAAAHAAEAAAAUAAoAAAACAAEAAAAUAAsAAAADAAEAAAAWAAMAAAAEAAAAAAAXAAMAAAAEAAAAAAAYAAMAAAAEAAAAAAAaAAYAAAABAAAAAAAaAAcAAAAGAAEAAAAaAAgAAAACAAEAAAAaAAkAAAADAAEAAAAaAAoAAAAAAAEAAAAaAAsAAAABAAEAAAAbAAYAAAADAAAAAAAbAAcAAAAGAAEAAAAbAAgAAAADAAEAAAAbAAkAAAAAAAEAAAAbAAoAAAABAAEAAAAbAAsAAAACAAEAAAAcAAYAAAACAAAAAAAcAAcAAAAGAAEAAAAcAAgAAAAHAAEAAAAcAAkAAAABAAEAAAAcAAoAAAACAAEAAAAcAAsAAAADAAEAAAAdAAYAAAAAAAAAAAAdAAcAAAAGAAEAAAAdAAgAAAAHAAEAAAAdAAkAAAACAAEAAAAdAAoAAAADAAEAAAAdAAsAAAAAAAEAAAAeAAYAAAADAAAAAAAeAAcAAAAGAAEAAAAeAAgAAAACAAEAAAAeAAkAAAADAAEAAAAeAAoAAAAAAAEAAAAeAAsAAAABAAEAAAAfAAYAAAABAAAAAAAfAAcAAAAGAAEAAAAfAAgAAAADAAEAAAAfAAkAAAAAAAEAAAAfAAoAAAABAAEAAAAfAAsAAAACAAEAAAAgAAYAAAAAAAAAAAAgAAcAAAAGAAEAAAAgAAgAAAAAAAEAAAAgAAkAAAABAAEAAAAgAAoAAAACAAEAAAAgAAsAAAADAAEAAAAiAAQAAAAEAAAAAAAjAAQAAAAEAAAAAAAkAAQAAAAEAAAAAAAmAAcAAAABAAAAAAAmAAgAAAAGAAEAAAAmAAkAAAADAAEAAAAmAAoAAAAAAAEAAAAmAAsAAAABAAEAAAAnAAcAAAAAAAAAAAAnAAgAAAAGAAEAAAAnAAkAAAAAAAEAAAAnAAoAAAABAAEAAAAnAAsAAAACAAEAAAAoAAcAAAAAAAAAAAAoAAgAAAAGAAEAAAAoAAkAAAABAAEAAAAoAAoAAAACAAEAAAAoAAsAAAADAAEAAAApAAcAAAADAAAAAAApAAgAAAAGAAEAAAApAAkAAAACAAEAAAApAAoAAAADAAEAAAApAAsAAAAAAAEAAAAqAAUAAAAEAAAAAAAqAAcAAAADAAAAAAAqAAgAAAAGAAEAAAAqAAkAAAADAAEAAAAqAAoAAAAAAAEAAAAqAAsAAAABAAEAAAArAAUAAAAEAAAAAAArAAcAAAACAAAAAAArAAgAAAAGAAEAAAArAAkAAAAAAAEAAAArAAoAAAABAAEAAAArAAsAAAACAAEAAAAsAAUAAAAEAAAAAAAsAAcAAAACAAAAAAAsAAgAAAAGAAEAAAAsAAkAAAAHAAEAAAAsAAoAAAACAAEAAAAsAAsAAAADAAEAAAAtAAcAAAABAAAAAAAtAAgAAAAGAAEAAAAtAAkAAAAHAAEAAAAtAAoAAAADAAEAAAAtAAsAAAAAAAEAAAAuAAcAAAABAAAAAAAuAAgAAAAGAAEAAAAuAAkAAAADAAEAAAAuAAoAAAAAAAEAAAAuAAsAAAABAAEAAAAvAAcAAAAAAAAAAAAvAAgAAAAGAAEAAAAvAAkAAAAAAAEAAAAvAAoAAAABAAEAAAAvAAsAAAACAAEAAAAwAAcAAAAAAAAAAAAwAAgAAAAGAAEAAAAwAAkAAAABAAEAAAAwAAoAAAACAAEAAAAwAAsAAAADAAEAAAAxAAcAAAADAAAAAAAxAAgAAAAGAAEAAAAxAAkAAAACAAEAAAAxAAoAAAADAAEAAAAxAAsAAAAAAAEAAAA=")
+tile_set = ExtResource("tiles")
+
+[node name="Traps" type="TileMapLayer" parent="." groups=["Traps"]]
+tile_map_data = PackedByteArray("AAAJAAkAAAAFAAAAAAAOAAkAAAAFAAAAAAAVAAkAAAAFAAAAAAAWAAkAAAAFAAAAAAAXAAkAAAAFAAAAAAAYAAkAAAAFAAAAAAAZAAkAAAAFAAAAAAAhAAkAAAAFAAAAAAAlAAkAAAAFAAAAAAA=")
+tile_set = ExtResource("tiles")
+
+[node name="Vine1" type="Node2D" parent="."]
+position = Vector2(1184, 182)
+script = ExtResource("vine")
+length = 276
+
+[node name="Vine2" type="Node2D" parent="."]
+position = Vector2(2240, 246)
+script = ExtResource("vine")
+length = 212
+
+[node name="Thorn1" type="Node2D" parent="."]
+position = Vector2(454, 448)
+script = ExtResource("thorn")
+ceiling = false
+period = 2.45
+offset = 0.8
+reach = 125
+
+[node name="Thorn2" type="Node2D" parent="."]
+position = Vector2(800, 192)
+script = ExtResource("thorn")
+ceiling = true
+period = 2.7
+offset = 0.1
+reach = 190
+
+[node name="Outlet2" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAMAAIAAAAGAAEAAAA=")
+tile_set = ExtResource("tiles")
+
+[node name="Thorn3" type="Node2D" parent="."]
+position = Vector2(1504, 192)
+script = ExtResource("thorn")
+ceiling = false
+period = 2.6
+offset = 0.7
+reach = 107
+
+[node name="Thorn4" type="Node2D" parent="."]
+position = Vector2(1881, 384)
+script = ExtResource("thorn")
+ceiling = false
+period = 2.5
+offset = 1.4
+reach = 135
+
+[node name="Thorn5" type="Node2D" parent="."]
+position = Vector2(2579, 256)
+script = ExtResource("thorn")
+ceiling = true
+period = 2.5
+offset = 0.4
+reach = 195
+
+[node name="Outlet5" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAoAAMAAAAGAAEAAAA=")
+tile_set = ExtResource("tiles")
+
+[node name="Bone1" type="Node2D" parent="."]
+position = Vector2(1056, 448)
+script = ExtResource("enemy")
+archer = false
+boss = false
+sovereign = false
+patrol = 42.0
+
+[node name="Bow2" type="Node2D" parent="."]
+position = Vector2(1248, 192)
+script = ExtResource("enemy")
+archer = true
+boss = false
+sovereign = false
+patrol = 38.0
+
+[node name="Bone3" type="Node2D" parent="."]
+position = Vector2(1888, 384)
+script = ExtResource("enemy")
+archer = false
+boss = false
+sovereign = false
+patrol = 82.0
+
+[node name="Bow4" type="Node2D" parent="."]
+position = Vector2(2784, 320)
+script = ExtResource("enemy")
+archer = true
+boss = false
+sovereign = false
+patrol = 46.0
+
+[node name="Lamp0" type="Node2D" parent="."]
+position = Vector2(96, 448)
+script = ExtResource("fixture")
+z_index = -1
+
+[node name="Lamp1" type="Node2D" parent="."]
+position = Vector2(3040, 448)
+script = ExtResource("fixture")
+z_index = -1
+
+[node name="Forge" type="Node2D" parent="."]
+position = Vector2(165, 448)
+script = ExtResource("fixture")
+forge = true
+z_index = -1
+
+[node name="Sign" type="Label" parent="Forge"]
+offset_left = -48.0
+offset_top = -112.0
+theme_override_fonts/font = ExtResource("font")
+theme_override_font_sizes/font_size = 20
+theme_override_constants/outline_size = 4
+text = "[E] Rün ocağı"
+
+[node name="Pickups" type="Node2D" parent="."]
+
+[node name="Potion1" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(166, 402)
+
+[node name="Potion2" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(358, 402)
+
+[node name="Potion3" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(550, 402)
+
+[node name="Potion4" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(742, 338)
+
+[node name="Potion5" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1062, 402)
+
+[node name="Potion6" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1190, 146)
+
+[node name="Potion7" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1318, 146)
+
+[node name="Potion8" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1510, 146)
+
+[node name="Potion9" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1766, 338)
+
+[node name="Potion10" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1958, 338)
+
+[node name="Potion11" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(2278, 210)
+
+[node name="Potion12" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(2534, 402)
+
+[node name="Potion13" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(2790, 274)
+
+[node name="Potion14" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(3046, 402)
+
+[node name="Rune1" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(337, 328)
+is_stone = true
+
+[node name="Rune2" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(785, 264)
+is_stone = true
+
+[node name="Rune3" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1105, 72)
+is_stone = true
+
+[node name="Rune4" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1425, 72)
+is_stone = true
+
+[node name="Rune5" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(1937, 264)
+is_stone = true
+
+[node name="Rune6" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(2257, 136)
+is_stone = true
+
+[node name="Rune7" parent="Pickups" instance=ExtResource("item")]
+position = Vector2(2769, 200)
+is_stone = true
+
+[node name="LevelFinishDoor" parent="." instance=ExtResource("door")]
+position = Vector2(3104, 415)
+
+[node name="Player" parent="." instance=ExtResource("player")]
+position = Vector2(89, 446)
+z_index = 3
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2(64, -94)
+limit_left = 0
+limit_top = -128
+limit_bottom = 650
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("ui")
