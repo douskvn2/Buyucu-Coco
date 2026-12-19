@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bfmh3fm2de78o"]
+
+[ext_resource type="Script" uid="uid://cucxl5dsdevya" path="res://Scripts/Coin.gd" id="1_hh4vd"]
+[ext_resource type="Texture2D" path="res://Assets/platformPack_item008.png" id="potion"]
+
+[node name="Coin" type="Area2D" unique_id=1455936821]
+script = ExtResource("1_hh4vd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1785195731]
+texture = ExtResource("potion")
+scale = Vector2(1.45, 1.45)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1751055802]
+polygon = PackedVector2Array(-8, -14, 8, -14, 18, -5, 18, -2, 2, 14, -1, 14, -17, -2, -17, -5)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
