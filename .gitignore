@@ -1,0 +1,10 @@
+.godot/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.pck
+*.exe
+*.wasm
+build/
+export_credentials.cfg
