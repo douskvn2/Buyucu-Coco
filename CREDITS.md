@@ -2,9 +2,11 @@
 
 ## Tasarım ve geliştirme
 
-Doğukan Çam — Oyun konsepti, bölüm ve mekanik tasarımı, görsel yönlendirme ve testler. Coco’nun temel karakter tasarımı, mor iksir ve bölüm sonu kapısı Doğukan Çam’ın çalışmalarıdır. Karakterin konuşma portresi ile oyun içindeki ana karakter sprite’ı ayrı dosyalardır.
+Oyunun genel tasarımını ve bölüm düzenlerini ben hazırladım. Oyunun ayrıntılı arka planlarını, açılış sahnelerini ve oyun içinde kullandığım bazı ek görselleri oluştururken ChatGPT’ye Aseprite’ta yaptığım çizimleri referans olarak verdim. Bunu yapmamın sebebi kendi çizim tarzımı ve renk paletimi korumak istememdi.
 
-Geliştirmede OpenAI ChatGPT ve Codex ile kod, dengeleme, arayüz, ses efektleri ve test çalışmaları yapıldı. Çevreler, sinematikler, yan karakterler ve simgeler dahil ek görsellerin üretimi ve düzenlenmesinde yapay zekâ desteği kullanıldı. Vize aşamasında Godot öğrenimi için Google Gemini’den de yararlanıldı. Ekran görüntüleri Godot projesinin çalıştırılmasıyla alındı.
+Oyunun kodlarının bir kısmını kendim yazdım. Daha önce deneyimim olmayan ve teknik olarak zorlandığım kısımlarda ChatGPT ve Codex’ten destek aldım. Ayrıca arayüz tasarımı, ses çalışmaları, oyun testleri ve rapor hazırlama sürecinde de bu araçlardan yararlandım.
+
+Karakterin konuşma portresi ile oyun içindeki ana karakter sprite’ı ayrı dosyalardır. Ekran görüntüleri Godot projesinin çalıştırılmasıyla alındı.
 
 ## Altyapı
 
