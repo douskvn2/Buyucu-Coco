@@ -1,0 +1,91 @@
+[gd_scene load_steps=43 format=3 uid="uid://bssjjygu83iwl"]
+
+[ext_resource type="Script" uid="uid://da11xjja1ocm7" path="res://Scripts/AudioManager.gd" id="1_hp1cr"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/arrow.wav" id="arrow"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/bite.wav" id="bite"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/blink.wav" id="blink"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/blink_warn.wav" id="blink_warn"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/block.wav" id="block"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/bone_hit.wav" id="bone_hit"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/bone_step.wav" id="bone_step"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/bones_fall.wav" id="bones_fall"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/boss_fall.wav" id="boss_fall"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/bow_draw.wav" id="bow_draw"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/coin_pickup.wav" id="coin_pickup"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/crown.wav" id="crown"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/earth.wav" id="earth"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/earth_q.wav" id="earth_q"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/fire.wav" id="fire"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/fire_burst.wav" id="fire_burst"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/fire_q.wav" id="fire_q"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/forge.wav" id="forge"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/freeze.wav" id="freeze"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/hurt.wav" id="hurt"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/ice.wav" id="ice"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/ice_q.wav" id="ice_q"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/jump.wav" id="jump"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/land.wav" id="land"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/lash.wav" id="lash"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/level_complete.wav" id="level_complete"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/melee.wav" id="melee"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/pillar_rise.wav" id="pillar_rise"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/pillar_warn.wav" id="pillar_warn"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/respawn.wav" id="respawn"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/rune.wav" id="rune"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/shield.wav" id="shield"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/step.wav" id="step"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/summon.wav" id="summon"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/thorn.wav" id="thorn"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/valmor_aim.wav" id="valmor_aim"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/valmor_awake.wav" id="valmor_awake"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/valmor_shot.wav" id="valmor_shot"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/valmor_volley.wav" id="valmor_volley"]
+
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/storm.wav" id="storm"]
+[ext_resource type="AudioStream" path="res://Assets/Sound/FX/storm_q.wav" id="storm_q"]
+
+[node name="AudioManager" type="Node"]
+script = ExtResource("1_hp1cr")
+sounds = {
+&"storm": ExtResource("storm"),
+&"storm_q": ExtResource("storm_q"),
+&"arrow": ExtResource("arrow"),
+&"bite": ExtResource("bite"),
+&"blink": ExtResource("blink"),
+&"blink_warn": ExtResource("blink_warn"),
+&"block": ExtResource("block"),
+&"bone_hit": ExtResource("bone_hit"),
+&"bone_step": ExtResource("bone_step"),
+&"bones_fall": ExtResource("bones_fall"),
+&"boss_fall": ExtResource("boss_fall"),
+&"bow_draw": ExtResource("bow_draw"),
+&"coin_pickup": ExtResource("coin_pickup"),
+&"crown": ExtResource("crown"),
+&"earth": ExtResource("earth"),
+&"earth_q": ExtResource("earth_q"),
+&"fire": ExtResource("fire"),
+&"fire_burst": ExtResource("fire_burst"),
+&"fire_q": ExtResource("fire_q"),
+&"forge": ExtResource("forge"),
+&"freeze": ExtResource("freeze"),
+&"hurt": ExtResource("hurt"),
+&"ice": ExtResource("ice"),
+&"ice_q": ExtResource("ice_q"),
+&"jump": ExtResource("jump"),
+&"land": ExtResource("land"),
+&"lash": ExtResource("lash"),
+&"level_complete": ExtResource("level_complete"),
+&"melee": ExtResource("melee"),
+&"pillar_rise": ExtResource("pillar_rise"),
+&"pillar_warn": ExtResource("pillar_warn"),
+&"respawn": ExtResource("respawn"),
+&"rune": ExtResource("rune"),
+&"shield": ExtResource("shield"),
+&"step": ExtResource("step"),
+&"summon": ExtResource("summon"),
+&"thorn": ExtResource("thorn"),
+&"valmor_aim": ExtResource("valmor_aim"),
+&"valmor_awake": ExtResource("valmor_awake"),
+&"valmor_shot": ExtResource("valmor_shot"),
+&"valmor_volley": ExtResource("valmor_volley")
+}
