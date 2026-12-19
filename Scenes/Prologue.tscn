@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/Prologue.gd" id="story"]
+
+[ext_resource type="AudioStream" path="res://Assets/Cinematic/lightfall.wav" id="score"]
+
+[node name="Prologue" type="CanvasLayer"]
+script = ExtResource("story")
+
+[node name="Score" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("score")
+autoplay = true
+volume_db = -4.0
