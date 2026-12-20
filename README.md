@@ -8,9 +8,9 @@ Valmor güneşi tacına hapsetti. Işıkkemer’in su yollarını temizlemek iç
 
 ## Oynanış
 
-Hikâye’yi seç. İlk geçit için yedi iksirden beşini topla ve kapıya yürü. Kalan iki iksir kesene gider. İleride bu birikimle yetenek açabilirsin. Altıncı bölümde Mira’nın notunu okuyup beş rün taşıyla ilk asanı yap. O andan itibaren kapıdan geçmek için bir asan olmalı ve bölümdeki düşmanları yenmelisin.
+Hikâye’yi seç. İlk geçidi açmak için beş iksir topla. Beşten sonra topladığın her iksir kesene gider. İleride kesendeki iksirleri rün taşlarıyla birlikte harcayarak asana özel bir yetenek açabilirsin. Altıncı bölümde Mira’nın notunu okuyup beş rün taşıyla ilk asanı yap. O andan itibaren kapıdan geçmek için bir asan olmalı ve bölümdeki düşmanları yenmelisin.
 
-Yedinci bölümden sonra canların biterse anıtta üç kalple yeniden başla veya ruh olarak bedenine ulaş. İkinci yolda ilerlemen korunur ama bir kalple dönersin. Seçimini fareyle yap.
+Yedinci bölümün başındaki anıt etkinleştikten sonra canların biterse iki seçeneğin var. Anıtta üç kalple yeniden doğabilir veya ruh olarak bedenine ulaşabilirsin. İkinci yolda ilerlemen korunur ama bir kalple dönersin. Seçimini fareyle yap.
 
 ## Kontroller
 
@@ -57,4 +57,10 @@ Godot 4.7.2, GDScript, GL Compatibility, 960 × 540 temel görünüm. Bölümler
 
 ## Kaynaklar ve krediler
 
-Doğukan Çam’ın Oyun İçin Programlama projesi. Platformer 2D Starter Kit temel alınmıştır. Geliştirme ve ek görsellerde yapay zekâ desteği kullanılmıştır. [Üretim bilgileri, kaynaklar ve lisanslar](CREDITS.md).
+**Doğukan Çam**
+
+Oyunun genel tasarımını, hikâyesini, bölüm düzenlerini ve oyun mekaniklerini ben belirledim. Çizimlerimi yaparken Aseprite uygulamasını kullandım. Ayrıntılı arka planlar, açılış sahneleri ve bazı ek görsellerin oluşturulmasında kendi çizimlerimi referans vererek ChatGPT’den destek aldım. Böylece kendi çizim tarzımı ve renk paletimi korumayı amaçladım.
+
+Kodların bir kısmını kendim yazdım. Teknik olarak zorlandığım noktalarda ChatGPT ve Codex’ten yardım aldım. Ayrıca ses tasarımı, arayüz çalışmaları ve bazı diyalogların düzenlenmesinde bu araçlardan yararlandım.
+
+Bu projeyi Oyun İçin Programlama dersi kapsamında Platformer 2D Starter Kit’i temel alarak geliştirdim. [Kaynaklar ve lisanslar](CREDITS.md).
