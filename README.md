@@ -4,13 +4,42 @@
 
 ## Proje hakkında
 
-Valmor güneşi tacına hapsetti. Işıkkemer’in su yollarını temizlemek için Mira’nın bıraktığı mor iksirleri bul, rün taşlarıyla bir asa döv ve Tutulma Kulesi’ne ulaş. Büyücü Coco, tek oyunculu bir 2B aksiyon platform oyunudur. Türkçe ve İngilizce oynanır.
+**Büyücü Coco**, Işıkkemer şehrinde geçen, tek oyunculu bir 2D platform oyunu. Coco’yu yöneterek 14 bölüm boyunca rıhtımdan Tutulma Kulesi’ne doğru ilerliyorsun. Amacın, şehri karanlığa gömen Valmor’u yenip gün ışığını geri getirmek.
 
-## Oynanış
+[Oyunu itch.io’da oyna](https://douskvn2.itch.io/buyucu-coco). Oyun Türkçe ve İngilizce dil seçenekleri sunuyor. Klavye ve fareyle oynanıyor.
 
-Hikâye’yi seç. İlk geçidi açmak için beş iksir topla. Beşten sonra topladığın her iksir kesene gider. İleride kesendeki iksirleri rün taşlarıyla birlikte harcayarak asana özel bir yetenek açabilirsin. Altıncı bölümde Mira’nın notunu okuyup beş rün taşıyla ilk asanı yap. O andan itibaren kapıdan geçmek için bir asan olmalı ve bölümdeki düşmanları yenmelisin.
+### Coco’nun hikâyesi
 
-Yedinci bölümün başındaki anıt etkinleştikten sonra canların biterse iki seçeneğin var. Anıtta üç kalple yeniden doğabilir veya ruh olarak bedenine ulaşabilirsin. İkinci yolda ilerlemen korunur ama bir kalple dönersin. Seçimini fareyle yap.
+Coco eskiden köprünün suya düşen gölgesine bakıp saati söyleyebilirdi. Bir sabah, daha öğle bile olmadan gölge kayboldu. Valmor, bakır kubbenin altındaki cevheri parçalamış ve gün ışığını tacına hapsetmişti. Cevherden sızan radyasyon kanallara karışınca insanlar hastalanmaya başladı.
+
+Şifacı Mira, Coco’ya eski bir harita gösterdi. Haritada rıhtımdan Valmor’un kulesine uzanan bir tahliye yolu vardı. Radyasyon bu yoldaki geçitlerin kilitlerini de etkilemişti. Mira ve diğer şifacılar, kilitleri temizlemek için hazırladıkları mor iksirleri geçitlerin yakınına bırakmışlardı.
+
+## Nasıl oynanır?
+
+Ana menüden **Hikâye**’yi seçtiğinde Fener Rıhtımı’nda başlıyorsun. Her bölümde platformlar arasında ilerleyip mor iksirleri toplaman ve bölümün sonundaki kapıya ulaşman gerekiyor.
+
+Kapıyı açmak için gereken iksir sayısı bölüme göre değişiyor. İlk bölümde 5, ikinci bölümde 7 iksir gerekiyor. Ekranın üstünde **3 / 5** yazıyorsa 3 iksir toplamışsın ve kapıyı açmak için 2 tane daha bulman gerekiyor. Gereken sayıya ulaştıktan sonra topladığın her iksir kesene gidiyor ve sonraki bölümlerde de sende kalıyor.
+
+İlk bölümlerde platformların arasındaki mesafeyi ve ne kadar yükseğe zıplayabildiğini öğreniyorsun. İlerledikçe sarmaşıklara tırmanman, dikenlerin geri çekilmesini bekleyip doğru anda geçmen ve iskelet okçuların atışlarından kaçman gerekiyor. Düşmanların olduğu bölümlerde yeterli iksiri toplasan bile son düşmanı yenene kadar kapı kapalı kalıyor.
+
+### Rün taşları ne işe yarıyor?
+
+İlk bölümlerden itibaren bulduğun rün taşlarını biriktir. Altıncı bölümde Mira’nın notunu okuduktan sonra **Rün Ocağı**’nda 5 rün taşıyla ilk asanı yapabilirsin. Alev, buz, toprak veya fırtına asalarından birini seçip daha sonra topladığın rün taşlarıyla asanı güçlendirebilirsin.
+
+Kesende biriken iksirler de burada işe yarıyor. Ocakta **4 iksir ve 2 rün taşı** harcayarak asanın özel yeteneğini açabilirsin. Örneğin bir okçu yolunu keserse buz asasıyla onu dondurabilirsin. Birkaç iskelet aynı anda üzerine gelirse fırtına asasıyla bir hortum çıkarıp hepsini havaya kaldırabilirsin. Özel yeteneğini kullanmak için **Q** tuşuna bas.
+
+### Zindanlara neden girmelisin?
+
+4, 7, 10 ve 12. bölümlerde ana yoldan ayrılıp birer zindan keşfedebilirsin. Hikâyeyi bitirmek için zindanlara girmen şart değil. Ancak her zindanın sonunda bir muhafızın koruduğu ödül sandığı var. İlk zindan olan **Zehirli Kökler**’de henüz asan yok. Burada üç mührü kırarak muhafızı yenebilir ve sandığı açabilirsin.
+
+Sandıklardan çıkan malzemeleri **Köz Çarşısı**’nda kullanabilirsin. Örneğin Mira’ya öz ve iksir götürerek canını yenileyen bir merhem hazırlatabilirsin. Büyülerinin daha fazla hasar vermesini istiyorsan Demirci Ares’e 1 kristal ve 2 rün taşı götürebilirsin.
+
+### Canların biterse ne olur?
+
+Yedinci bölümün başındaki **Ruh Anıtı**’na ulaşmadan önce tüm canlarını kaybedersen ilk bölüme dönersin. Anıt etkinleştikten sonra ise önüne iki seçenek çıkar. Seçimini fareyle yapabilirsin.
+
+- **Anıtta yeniden doğ** seçeneğiyle yedinci bölümün başına üç kalple dönersin. Asan, eşyaların ve kaynakların anıta ilk ulaştığın hâline döner. Sonradan kazandıklarını kaybedersin.
+- **Bedenini ara** seçeneğiyle anıttan ruh olarak yola çıkarsın. Düşmanlar ve tuzaklar sana zarar vermez. Öldüğün yere ulaşıp **E** tuşuna bastığında eşyalarını ve kaynaklarını koruyarak tek kalple kaldığın yerden devam edersin.
 
 ## Kontroller
 
